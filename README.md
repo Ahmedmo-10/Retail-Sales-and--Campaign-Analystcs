@@ -19,6 +19,8 @@ The project follows a complete data analytics workflow, starting with data resea
 
 ## 📂 Dataset
 
+**Original Dataset:** [Dunnhumby – The Complete Journey on Kaggle](https://www.kaggle.com/datasets/frtgnn/dunnhumby-the-complete-journey)
+
 The project uses a retail dataset containing multiple related tables:
 
 | Dataset | Description |
