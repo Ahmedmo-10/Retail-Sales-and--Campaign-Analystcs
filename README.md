@@ -168,8 +168,9 @@ Retail-Sales-and--Campaign-Analystcs/
 
 ## 🔗 Project Resources
 
-- **Google Drive — Project Files:** [Open shared project folder](https://drive.google.com/drive/u/1/folders/1Pi_hFU3nNqo_ytQcgXQdNYb12ybAHsOP)
+The following Google Drive folder contains the project files uploaded for sharing and reference:
 
+- **Google Drive — Uploaded Project Files:** [Open the shared folder](https://drive.google.com/drive/u/1/folders/1Pi_hFU3nNqo_ytQcgXQdNYb12ybAHsOP)
 ## 👨‍🏫 Instructor
 
 **Amr Ayyad**
