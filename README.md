@@ -36,27 +36,29 @@ The project uses a retail dataset containing multiple related tables:
 
 ## 🔍 Project Scope
 
-The analysis covers:
+The completed analysis covers:
 
-1. **Sales Performance** — Weekly sales, transactions, baskets, and units sold.
-2. **Department Analysis** — Comparing sales performance across departments.
-3. **Customer Analysis** — Understanding customer and household characteristics.
-4. **RFM Segmentation** — Classifying customers based on recency, frequency, and monetary value.
-5. **Campaign Analysis** — Evaluating targeted households and coupon redemption.
-6. **Data Quality** — Checking missing values, inconsistencies, and invalid records.
-7. **Business Insights** — Turning analytical results into useful findings.
+1. **Sales Performance** — Analyzing weekly sales, transaction activity, baskets, and quantities sold.
+2. **Department Performance** — Comparing sales contribution and performance across departments.
+3. **Customer & Household Analysis** — Exploring customer behavior and available household demographic groups.
+4. **RFM Segmentation** — Grouping customers using recency, frequency, and monetary value to identify customer segments.
+5. **Campaign & Coupon Analysis** — Reviewing campaign targeting, coupon activity, and redemption performance.
+6. **Data Quality & Preparation** — Identifying and handling missing, inconsistent, and invalid records during data preparation.
+7. **Business Insights** — Presenting the results through SQL analysis and interactive Power BI dashboards.
 
 ## 📊 Key Performance Indicators (KPIs)
 
-- **Total Sales**
-- **Number of Transactions / Baskets**
-- **Customer Count**
-- **Units Sold**
-- **Sales by Department**
-- **Sales by Income Group**
-- **Customer RFM Segments**
-- **Campaign Redemption Rate**
-- **Weekly Sales Trends**
+The project tracks and analyzes the following business measures:
+
+- **Total Sales** — Overall sales generated across the analyzed transactions.
+- **Total Transactions / Baskets** — The volume of recorded shopping activity.
+- **Customer Count** — The number of distinct customers represented in the analysis.
+- **Units Sold** — The total quantity of products purchased.
+- **Sales by Department** — Sales contribution and performance across departments.
+- **Sales by Income Group** — Comparing sales across household income categories.
+- **RFM Customer Segments** — Customer distribution across behavioral segments.
+- **Coupon & Campaign Redemption** — Redemption activity and campaign performance.
+- **Weekly Sales Trends** — Changes in sales performance over time.
 
 ## 🛠️ Tools & Technologies
 
@@ -92,7 +94,7 @@ Prepare the analytical database, establish relationships, perform SQL queries, v
 Build the complete interactive dashboard containing KPIs, trends, comparisons, filters, visualizations, and business insights.
 
 ### Phase 5 — Final Presentation
-Present the complete project workflow, analytical results, dashboard, and key findings.
+Present the completed project workflow, analytical results, Power BI dashboard, and key business findings.
 
 ## 👥 Team Members
 
@@ -178,8 +180,8 @@ The following Google Drive folder contains the project files uploaded for sharin
 
 ## 🎯 Final Output
 
-The final project will deliver an interactive **Power BI dashboard** that presents the main KPIs, sales trends, customer segments, campaign performance, and key business insights derived from the analyzed retail data.
+The project delivers a complete data analytics workflow using **Python, SQL / PostgreSQL, and Power BI**, supported by a six-page interactive dashboard. The final output brings together sales performance, department and household analysis, RFM customer segmentation, campaign and coupon insights, and key business findings in one analytical project.
 
 ## 📌 Project Status
 
-**In Progress — Project files are being finalized before upload.**
+**Completed — Data preparation, SQL analysis, Power BI dashboard development, and the final project presentation have been completed.**
