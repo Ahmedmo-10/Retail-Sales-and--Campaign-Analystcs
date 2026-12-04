@@ -118,6 +118,7 @@ Present the complete project workflow, analytical results, dashboard, and key fi
 - Contributed to extracting and organizing analytical results from the database.
 - Supported analyses including **weekly sales, department performance, income groups, RFM segmentation, and campaign redemption**.
 - Contributed to the **Power BI stage** by supporting KPIs, visualizations, trends, and business insights.
+- Worked with **Ahmed on preparing the Final Project Presentation** and organizing the project content and key findings.
 
 ## 📅 Work Plan
 
